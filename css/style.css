@@ -1,0 +1,139 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f4f4;
+}
+
+/* HEADER */
+header {
+    background: #222;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+/* SECTIONS */
+section {
+    padding: 20px;
+}
+
+/* CARTES PROJETS */
+div {
+    background: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+}
+
+/* BOUTONS */
+button {
+    background: #222;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 10px;
+    background: #222;
+    color: white;
+    margin-top: 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    body {
+        font-size: 14px;
+    }
+
+    nav a {
+        display: block;
+        margin: 5px 0;
+    }
+}
+
+/* Animations pour les projets */
+div {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+div:hover {
+    transform: scale(1.03);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Animations pour les liens du menu */
+nav a {
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ff9800;
+}
+
+body.dark-mode {
+    background: #121212;
+    color: #f5f5f5;
+}
+
+body.dark-mode header,
+body.dark-mode footer {
+    background: #1e1e1e;
+}
+
+body.dark-mode div {
+    background: #1e1e1e;
+    color: #f5f5f5;
+}
+
+body.dark-mode nav a {
+    color: #f5f5f5;
+}
+
+body.dark-mode nav a:hover {
+    color: #ff9800;
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+img {
+    width: 25%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.photo-profil {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    /* rend rond */
+    object-fit: cover;
+    border: 4px solid #ff9800;
+    margin-top: 20px;
+}
+
+.photo-profil {
+    transition: transform 0.3s;
+}
+
+.photo-profil:hover {
+    transform: scale(1.1);
+}
